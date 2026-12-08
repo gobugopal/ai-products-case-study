@@ -2,10 +2,10 @@
 
 **Astro Guru+ and PoojasGuru+ — Tamil–English AI advisory apps**
 
-By **Gobu Gopal** · Product designer & lead developer · Bangalore, India
+By **Gobu Gopal** · Product designer & builder · Bangalore, India
 [LinkedIn](https://www.linkedin.com/in/gobugopal) · [Behance](https://www.behance.net/gobug) · [Astro Guru+ on Google Play](https://play.google.com/store/apps/details?id=com.astroguruplus.official)
 
-> This repository documents the product thinking, architecture and AI design decisions behind two apps I designed and built. The production source code is private.
+> This repository documents the product thinking, architecture and AI design decisions behind two apps I designed and built using AI-assisted development and no-code/low-code tools. I own the product design, architecture decisions, prompts, guardrails, testing and release. The production source code is private.
 
 ---
 
@@ -65,7 +65,7 @@ A proactive agent layer for Astro Guru+ (daily insights, a router agent, expert 
 
 ## Tech stack
 
-Flutter · Dart · Firebase (Cloud Functions, Firestore, Auth, Secret Manager) · Node.js · Anthropic Claude API · Google Play Billing
+No-code/low-code platform · AI-assisted development · Flutter · Firebase (Cloud Functions, Firestore, Auth, Secret Manager) · Anthropic Claude API · Google Play Billing
 
 ## Contact
 
