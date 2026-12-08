@@ -65,7 +65,7 @@ A proactive agent layer for Astro Guru+ (daily insights, a router agent, expert 
 
 ## Tech stack
 
-Flutter · Dart · Firebase (Cloud Functions, Firestore, Auth, Secret Manager) · Node.js · Anthropic Claude API · Google Play Billing
+Flutter · Dart · Firebase (Cloud Functions, Firestore, Auth, Secret Manager) · Anthropic Claude API · Google Play Billing
 
 ## Contact
 
